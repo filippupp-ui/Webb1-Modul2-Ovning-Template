@@ -259,3 +259,29 @@ p {
   }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+@keyframe textfade{
+from{
+  opacity: 0;
+}
+to{
+  opacity: 1;
+}
+
+}
+
+.rubrik, .andrarubrik{
+  animation: textfade 1s ease-in;
+}
+
+
