@@ -69,7 +69,7 @@ main {
     margin-top: 600px;
     background-color: rgb(250, 246, 240);
     ;
-    background: linear-gradient(rgba(250, 235, 215, 0), rgba(250, 235, 215, 0.336), rgba(250, 235, 215, 0.815), antiquewhite 100px);
+    background: linear-gradient(rgba(250, 235, 215, 0), rgba(250, 235, 215, 0.336), rgba(250, 235, 215, 0.815), rgb(250, 246, 240) 100px);
 
 }
 
@@ -103,6 +103,7 @@ main {
 
 p {
     color: black;
+
 }
 
 
@@ -111,7 +112,11 @@ h2 {
     margin-top: 140px;
     margin-bottom: 10px;
     margin-left: 100px;
-    color: black;
+    background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
 }
 
 .bilden {
@@ -123,10 +128,8 @@ h2 {
     height: 95vh;
     top: 0;
     left: 0;
+ }
 
-
-
-}
 
 .andra {
     margin-top: 50px;

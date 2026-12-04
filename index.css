@@ -11,7 +11,7 @@ body {
   display: flex;
   flex-direction: column;
   background-color: rgb(250, 246, 240);
-
+  overflow-x: hidden;
 }
 
 nav ul {
@@ -27,6 +27,7 @@ nav ul {
   z-index: 2;
 
 }
+
 
 nav ul li:hover {
   background-color: rgb(238, 230, 230);
@@ -108,11 +109,15 @@ main {
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, ;
   font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
 
+
+
+
 }
 
 
+
 .headertext {
-  width: 100vw;
+  width: 110vw;
   text-align: center;
   color: black;
   font-weight: bold;
@@ -144,6 +149,7 @@ main {
   width: 100vw;
   height: 100px;
   margin-top: 70px;
+  margin-bottom: -30px;
 }
 
 .imgetta {
@@ -179,7 +185,7 @@ footer {
 
 .andra h2 {
   text-align: center;
-  color: black;
+  color: rgba(249, 249, 249, 0);
   font-weight: bold;
   font-size: 24px;
   display: flex;
@@ -200,7 +206,6 @@ footer {
   justify-self: center;
   align-items: center;
   margin-bottom: 70px;
-  margin-top: 30px;
 
 }
 
@@ -209,8 +214,9 @@ footer {
 .burgerbakgrund {
   width: 50%;
   margin-top: 0;
-  margin-right: 60px;
-
+  margin-right: 50px;
+  animation: jump 5s linear forwards infinite;
+  animation-delay: 2s;
 
 }
 
@@ -220,16 +226,14 @@ footer {
     translate (3800px 200px);
   }
 
+  
 
   100% {
-    translate: -1500px 160px;
+
+   translate: -120px 18px;
   }
 
 
-}
-
-.burgerbakgrund {
-  animation: jump 20s linear forwards infinite;
-  animation-delay: 3s;
+ 
 
 }
