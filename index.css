@@ -220,20 +220,41 @@ footer {
 
 }
 
+
+
+
+
+
+
 @keyframes jump {
-
-  0% {
-    translate (3800px 200px);
-  }
-
-  
-
-  100% {
-
-   translate: -120px 18px;
-  }
-
 
  
 
+
+  100% {
+    translate: -1500px 160px;
+  }
+
+
 }
+
+.burgerbakgrund {
+  animation: jump 20s linear forwards infinite;
+  animation-delay: 3s;
+
+}
+
+.whitetexthistory{
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+ 
