@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(250, 246, 240);
+
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  list-style: none;
+  gap: 5vw;
+  position: fixed;
+  z-index: 2;
+
+}
+
+nav ul li:hover {
+  background-color: rgb(238, 230, 230);
+
+}
+
+nav li {
+  width: 80px;
+  justify-content: center;
+  justify-items: center;
+  height: 60px;
+  align-content: center;
+  padding: 15px;
+}
+
+.huvud {
+  display: flex;
+  flex-direction: row;
+  width: 100vw;
+  margin-top: 80px;
+
+}
+
+nav ul a {
+  margin-top: 30px;
+
+}
+
+.sista {
+  width: 108px;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(35, 35, 95);
+  font-weight: bold;
+  font-style: italic;
+  font-size: 17px;
+  transition: color 0.2s;
+}
+
+.hoverett:hover {
+  background-color: inherit;
+}
+
+main {
+  flex-grow: 1;
+  margin-top: 80px;
+  min-width: none;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+
+
+}
+
+.imgett {
+  width: 150px;
+  border-radius: 10px;
+  margin-left: 15px;
+
+}
+
+
+.h2text {
+  background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  font-size: 95px;
+  margin-top: 30px;
+  margin-left: 130px;
+  display: flex;
+  flex-direction: row;
+  justify-self: left;
+  display: block;
+  letter-spacing: 3px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, ;
+  font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
+
+}
+
+
+.headertext {
+  width: 100vw;
+  text-align: center;
+  color: black;
+  font-weight: bold;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+  align-items: center;
+  margin-top: 5px;
+  rotate: -6deg;
+  background-color: antiquewhite;
+  height: 165px;
+
+
+}
+
+.theburgerjoint {
+  width: 100vw;
+  display: flex;
+  text-align: center;
+  color: black;
+  font-weight: bold;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  font-weight: 800;
+  justify-content: center;
+  justify-self: center;
+  width: 100vw;
+  height: 100px;
+  margin-top: 70px;
+}
+
+.imgetta {
+  height: 50px;
+  align-items: top;
+  align-self: top;
+  align-content: center;
+  margin-top: -8px;
+}
+
+
+
+footer {
+  background-color: antiquewhite;
+  text-align: center;
+  padding: 20px;
+  font-size: 17px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  height: 10vh;
+  align-items: center;
+  color: black;
+
+}
+
+.andra {
+  color: black;
+  height: 125px;
+  z-index: -1;
+
+}
+
+.andra h2 {
+  text-align: center;
+  color: black;
+  font-weight: bold;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+  align-items: center;
+
+}
+
+.andra p {
+  width: 100vw;
+  text-align: center;
+  color: black;
+  font-weight: bold;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+  align-items: center;
+  margin-bottom: 70px;
+  margin-top: 30px;
+
+}
+
+
+
+.burgerbakgrund {
+  width: 50%;
+  margin-top: 0;
+  margin-right: 60px;
+
+
+}
+
+@keyframes jump {
+
+  0% {
+    translate (3800px 200px);
+  }
+
+
+  100% {
+    translate: -1500px 160px;
+  }
+
+
+}
+
+.burgerbakgrund {
+  animation: jump 20s linear forwards infinite;
+  animation-delay: 3s;
+
+}

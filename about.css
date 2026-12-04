@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom, rgb(85, 34, 4), );
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    min-height: 100vh;
+    min-width: 100vw;
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(35, 35, 95);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 17px;
+    transition: color 0.2s;
+    z-index: 3;
+}
+
+.andrabilden {
+    width: 40vw;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    list-style: none;
+    gap: 5vw;
+    position: fixed;
+
+}
+
+nav ul li:hover {
+    background-color: rgb(238, 230, 230);
+
+}
+
+nav li {
+    width: 80px;
+    justify-content: center;
+    justify-items: center;
+    height: 60px;
+    align-content: center;
+    padding: 15px;
+
+}
+
+.sista {
+    width: 108px;
+}
+
+main {
+    flex-grow: 1;
+    flex-direction: column;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 600px;
+    background-color: rgb(250, 246, 240);
+    ;
+    background: linear-gradient(rgba(250, 235, 215, 0), rgba(250, 235, 215, 0.336), rgba(250, 235, 215, 0.815), antiquewhite 100px);
+
+}
+
+.imgetta {
+    height: 47px;
+    align-items: top;
+    align-self: top;
+    align-content: center;
+    margin-top: -8px;
+    width: 50px;
+}
+
+
+
+
+.förstatexten {
+    line-height: 37px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    height: min-content;
+    z-index: 5;
+    width: 100vw;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-bottom: 70px;
+
+
+
+
+}
+
+p {
+    color: black;
+}
+
+
+h2 {
+    font-size: 40px;
+    margin-top: 140px;
+    margin-bottom: 10px;
+    margin-left: 100px;
+    color: black;
+}
+
+.bilden {
+    width: 100%;
+    display: block;
+    max-width: none;
+    position: fixed;
+    z-index: -2;
+    height: 95vh;
+    top: 0;
+    left: 0;
+
+
+
+}
+
+.andra {
+    margin-top: 50px;
+}
+
+footer {
+    background-color: rgba(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    height: 10vh;
+    align-items: center;
+    color: white;
+    z-index: 6;
+}
+
+.namnet {
+    color: white;
+}
