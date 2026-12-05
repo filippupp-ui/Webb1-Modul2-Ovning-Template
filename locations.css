@@ -107,7 +107,7 @@ animation: burg 1.5s ease-out, forwards;
   border: 2px white solid;
   border-radius: 15px;
   animation: burg 1.5s ease-out, forwards;
-  
+ 
 
 }
 
@@ -180,6 +180,91 @@ main::before {
 
 .sverigebild {
   position: abs;
+}
+
+@keyframes burg {
+
+  0% {
+    opacity: 0;
+    transform: translateY(1750px);
+    transform: scale(0.01) rotate(3deg);
+    filter: blur(10px);
+
+  }
+
+  70% {
+    filter: blur(3px);
+
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+    filter: blur(0);
+
+
+  }
+
+}
+
+.img2{
+    position: relative;
+    display: inline-block;
+}
+
+.img2 img{
+    display: block;
+    border-radius: 15px;
+}
+
+.img2::before{
+content: "";
+position: absolute;
+inset: 0;
+background-image: url(sweden.webp);
+background-size: cover;
+filter: blur(25px) saturate(1.5);
+z-index: -1;
+transform: scale(1.05);
+
+opacity: 0;
+animation: fadeinglow 1s ease-out 1s forwards;
+}
+
+@keyframes fadeinglow{
+    to{
+        opacity: 1;
+    }
+}
+
+.img3{
+    position: relative;
+    display: inline-block;
+}
+
+.img3 img{
+    display: block;
+    border-radius: 15px;
+}
+
+.img3::before{
+content: "";
+position: absolute;
+inset: 0;
+background-image: url(danmark.avif);
+background-size: cover;
+filter: blur(25px) saturate(1.5);
+z-index: -1;
+transform: scale(1.05);
+opacity: 0;
+animation: fadeinglow 1s ease-out 1s forwards;
+
+}
+
+@keyframes fadeinglow{
+    to{
+        opacity: 1;
+    }
 }
 
 @keyframes burg {
