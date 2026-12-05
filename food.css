@@ -261,16 +261,7 @@ p {
 }
 
 
-
-
-
-
-
-
-
-
-
-@keyframe textfade{
+@keyframes textfade{
 from{
   opacity: 0;
 }
