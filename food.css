@@ -72,14 +72,11 @@ nav a {
   transition: color 0.2s;
 }
 
-
-
 img {
   width: 43vh;
   margin: 13px;
   border-radius: 15px;
 }
-
 
 .rubrik {
   justify-content: center;
@@ -104,11 +101,11 @@ img {
   justify-content: center;
   text-align: center;
   padding-bottom: 20px;
-  font-size: 66px;
+  font-size: 150px;
   margin-top: 48px;
   margin-bottom: 30px;
 
-  background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
+  background: linear-gradient(to right, rgb(62, 255, 52), rgb(22, 90, 24));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -118,8 +115,6 @@ img {
   font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
 }
 
-
-
 .sidedishes {
   margin-top: 80px
 }
@@ -127,23 +122,23 @@ img {
 .burgersection {
   display: flex;
   text-align: center;
-  justify-content: center;
+  justify-content: space-between;
+  align-items: center;
   font-family: Georgia, 'Times New Roman', Times, serif;
-  margin-top: 80px;
-  padding-bottom: 30px;
-  padding-top: 30px;
+  padding: 30px;
+  padding-left: 80px;
+  padding-right: 80px;
 }
 
 .sidedishsection {
   display: flex;
   text-align: center;
   justify-content: space-between;
+  align-items: center;
   font-family: Georgia, 'Times New Roman', Times, serif;
   padding: 30px;
   padding-left: 80px;
   padding-right: 80px;
-
-
 }
 
 main h3 {
@@ -260,7 +255,6 @@ p {
   }
 
 }
-
 
 
 
