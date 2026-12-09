@@ -126,20 +126,6 @@ main {
 
 
 
-@keyframes flytanderam {
-  0% {
-    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-  }
-
-  50% {
-    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
-  }
-
-  100% {
-    border-radius: 50% 50% 40% 60% / 40% 70% 50% 60%;
-  }
-}
-
 
 @keyframes ljusblank {
   from {
@@ -222,7 +208,7 @@ body:has(.dold:checked) {
   background-size: 400% 400%;
 }
 
-.dold:checked~.hotdrinks .andrabilden {
+body:has(.dold:checked) .andrabilden {
   animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, flyttahöger 0.5s linear infinite;
 }
 
@@ -256,7 +242,7 @@ body:has(.dold:checked) table {
 }
 
 body:has(.dold:checked) .knapp {
-  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, färg 2s ease infinite, snurra 0.9s linear infinite ;
+  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, färg 2s ease infinite, snurra 2s linear infinite ;
   background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
   background-size: 400% 400%;
 
@@ -342,8 +328,6 @@ main img {
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, ;
   font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
   border: none;
-
- 
 
 
 }

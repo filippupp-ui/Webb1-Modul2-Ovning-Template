@@ -31,10 +31,11 @@ nav ul {
 
 @keyframes blinka {
   0% {
-    color: #ff0000; 
+    color: #ff0000;
   }
+
   50% {
-    color: #0037ff; 
+    color: #0037ff;
   }
 }
 
@@ -50,6 +51,7 @@ nav li {
   height: 60px;
   align-content: center;
   padding: 15px;
+  align-items: center;
 }
 
 .huvud {
@@ -61,7 +63,7 @@ nav li {
 }
 
 nav ul a {
-  margin-top: 30px;
+  margin-top: 35px;
 
 }
 
@@ -94,9 +96,11 @@ main {
 }
 
 .imgett {
-  width: 150px;
+  width: 140px;
   border-radius: 10px;
   margin-left: 15px;
+  padding-top: 60px;
+  align-self: center;
 
 }
 
@@ -118,12 +122,13 @@ main {
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, ;
   font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
 
+  animation: hejhej 0.3s linear forwards;
 }
 
 
 
 .headertext {
-  width: 110vw;
+  width: 150vw;
   text-align: center;
   color: black;
   font-weight: bold;
@@ -228,13 +233,237 @@ footer {
 
   0% {
     translate: (3800px 200px);
+
   }
 
-  
+
 
   100% {
 
-   translate: -1490px 154px;
+    translate: -1490px 154px;
   }
 
+}
+
+@keyframes hejhej {
+
+  0% {
+    translate: 0px 800px;
+    rotate: -20deg;
+    filter: blur(10);
+  }
+
+  100% {
+
+    translate: 0px 0px;
+    rotate: 0deg;
+    filter: blur(10)
+  }
+
+}
+
+
+
+
+
+
+
+
+.hoverett {
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+}
+
+.hoverett:hover {
+  background-color: transparent !important;
+}
+
+.knapp {
+  padding: 10px;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+  z-index: 50;
+  cursor: pointer;
+  display: flex;
+  justify-self: right;
+  height: 40px;
+  width: 88px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+  margin-top: -5px;
+
+
+  animation: blinka 2s infinite alternate;
+}
+
+.nej:hover {
+  background-color: transparent !important;
+}
+
+
+.knapp::after {
+  content: "Tryck!!";
+}
+
+body:has(.dold:checked) .knapp::after {
+  content: "Stäng av!";
+}
+
+.dold {
+  display: none;
+}
+
+
+body:has(.dold:checked) {
+  animation: färg 0.5s ease infinite;
+  background: linear-gradient(-45deg, #e7a38f, #efa5c1, #92d4ec, #91c6ba);
+  background-size: 400% 400%;
+}
+
+body:has(.dold:checked) .knapp {
+  animation: färg 2s ease infinite, snurra 2s linear infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+}
+
+body:has(.dold:checked) .h2text,
+body:has(.dold:checked) .andra h2,
+body:has(.dold:checked) .andra p,
+body:has(.dold:checked) .theburgerjoint {
+  animation: svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite, flyttaupp 0.3s linear infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
+body:has(.dold:checked) .burgerbakgrund {
+  animation: ljusblank 2s infinite, rgbSkifte 3s linear infinite, snurra 0.5s linear infinite;
+}
+
+
+body:has(.dold:checked) .headertext {
+animation: rgbSkifte 3s linear infinite, ljusblank 2s infinite, svava 0.2s ease-in-out infinite alternate, flyttavänster 0.4s linear infinite ;
+}
+
+
+
+@keyframes färg {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes rgbSkifte {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+@keyframes ljusblank {
+  from {
+    -webkit-mask-position: 150%;
+  }
+
+  to {
+    -webkit-mask-position: -50%;
+  }
+}
+
+@keyframes svava {
+  0% {
+    transform: perspective(600px) rotateX(4deg) rotateY(-6deg) translateY(0);
+  }
+
+  100% {
+    transform: perspective(600px) rotateX(-4deg) rotateY(6deg) translateY(-15px);
+  }
+}
+
+@keyframes blinka {
+
+  0%,
+  40%,
+  80% {
+    background-color: #ff0055;
+  }
+
+  20%,
+  60%,
+  100% {
+    background-color: #007bff;
+  }
+}
+
+@keyframes flyttahöger {
+  0% {
+    transform: translateX(0) rotate(5deg);
+  }
+
+  70% {
+    transform: translateX(120px) rotate(-5deg);
+  }
+
+  100% {
+    transform: translateX(0) rotate(5deg);
+  }
+}
+
+@keyframes flyttavänster {
+  0% {
+    transform: translateX(0) rotate(-5deg);
+  }
+
+  70% {
+    transform: translateX(-120px) rotate(5deg);
+  }
+
+  100% {
+    transform: translateX(0) rotate(-5deg);
+  }
+}
+
+@keyframes snurra {
+  from {
+    transform: rotate(0deg) ;
+
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+@keyframes flyttaupp {
+  0% {
+    transform: translateY(0);
+  }
+
+  70% {
+    transform: translateY(-50px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
 }

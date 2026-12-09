@@ -113,10 +113,10 @@ h2 {
     margin-bottom: 10px;
     margin-left: 100px;
     background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  font-weight: 800;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
 }
 
 .bilden {
@@ -128,7 +128,7 @@ h2 {
     height: 95vh;
     top: 0;
     left: 0;
- }
+}
 
 
 .andra {
@@ -151,4 +151,107 @@ footer {
 
 .namnet {
     color: white;
+}
+
+
+
+
+
+
+
+
+.hoverett {
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+}
+
+.hoverett:hover {
+  background-color: transparent !important;
+}
+
+.knapp {
+ padding: 10px;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+  z-index: 50;
+  cursor: pointer;
+  display: flex;
+  justify-self: right;
+  height: 40px;
+  width: 88px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+  margin-top: -5px;
+
+  animation: blinka 2s infinite alternate;
+}
+
+
+.nej:hover {
+  background-color: transparent !important;
+}
+
+
+.knapp::after {
+  content: "Tryck!!";
+}
+
+body:has(.dold:checked) .knapp::after {
+  content: "Stäng av!";
+}
+
+.dold {
+  display: none;
+}
+
+body:has(.dold:checked) .bilden {
+  animation: rgbSkifte 1s linear infinite, ljusblank 1s infinite;
+  background: linear-gradient(-45deg, #e7a38f, #efa5c1, #92d4ec, #91c6ba);
+  background-size: 400% 400%;
+}
+
+body:has(.dold:checked) .knapp {
+  animation: färg 2s ease infinite, snurra 2s linear infinite ;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+}
+
+
+@keyframes blinka {
+  0%, 40%, 80% { background-color: #ff0055; }
+  20%, 60%, 100% { background-color: #007bff; }
+}
+
+
+@keyframes rgbSkifte {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+@keyframes flytanderam {
+  0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  100% { border-radius: 50% 50% 40% 60% / 40% 70% 50% 60%; }
+}
+
+@keyframes ljusblank {
+  from { -webkit-mask-position: 150%; }
+  to { -webkit-mask-position: -50%; }
+}
+
+
+@keyframes snurra {
+  from {
+    transform: rotate(0deg) ;
+
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }

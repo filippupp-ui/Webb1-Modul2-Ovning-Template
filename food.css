@@ -315,7 +315,7 @@ body:has(.dold:checked) {
 }
 
 body:has(.dold:checked) .knapp {
-  animation:  ljusblank 2s infinite, rgbSkifte 5s linear infinite, färg 2s ease infinite;
+  animation:  ljusblank 2s infinite, rgbSkifte 5s linear infinite, färg 2s ease infinite, snurra 2s linear infinite;
   background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
   background-size: 400% 400%;
 }
@@ -362,12 +362,6 @@ body:has(.dold:checked) .svart img {
 @keyframes rgbSkifte {
   0% { filter: hue-rotate(0deg); }
   100% { filter: hue-rotate(360deg); }
-}
-
-@keyframes flytanderam {
-  0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
-  50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
-  100% { border-radius: 50% 50% 40% 60% / 40% 70% 50% 60%; }
 }
 
 @keyframes ljusblank {
