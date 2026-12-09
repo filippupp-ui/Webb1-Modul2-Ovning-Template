@@ -31,6 +31,7 @@ nav ul {
   list-style: none;
   gap: 3vw;
   position: fixed;
+  z-index: 100;
 }
 
 .imgetta {
@@ -74,8 +75,8 @@ nav a {
 
 
 img {
-  width: 45vh;
-  margin: 15px;
+  width: 43vh;
+  margin: 13px;
   border-radius: 15px;
 }
 
@@ -214,7 +215,7 @@ p {
   0% {
     opacity: 0;
     transform: translateY(1750px);
-    transform: scale(0.01) rotate(3deg);
+    transform: scale(0.01) rotate(5deg);
     filter: blur(10px);
 
   }
@@ -258,4 +259,157 @@ p {
 
   }
 
+}
+
+
+
+
+
+
+
+.knapp {
+  padding: 10px;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+  z-index: 50;
+  cursor: pointer;
+  display: flex;
+  justify-self: right;
+  height: 20px;
+  width: 70px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+  margin-top: -5px;
+
+
+
+  animation: blinka 2s infinite alternate;
+}
+
+.nej:hover {
+  background-color: transparent !important;
+}
+
+
+.knapp:active {
+  background-color: #ff0055;
+  animation: färg 3s ease infinite;
+}
+
+.knapp::after {
+  content: "Tryck!!";
+}
+
+body:has(.dold:checked) .knapp::after {
+  content: "Stäng av!";
+}
+
+.dold {
+  display: none;
+}
+
+
+body:has(.dold:checked) {
+  animation: färg 2s ease infinite;
+  background: linear-gradient(-45deg, #e7a38f, #efa5c1, #92d4ec, #91c6ba);
+  background-size: 400% 400%;
+}
+
+body:has(.dold:checked) .knapp {
+  animation:  ljusblank 2s infinite, rgbSkifte 5s linear infinite, färg 2s ease infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+}
+
+
+body:has(.dold:checked) .rubrik,
+body:has(.dold:checked) .andrarubrik {
+  animation: svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
+body:has(.dold:checked) .vit {
+  animation: svava 0.7s ease-in-out infinite alternate, färg 3s ease infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+}
+
+
+body:has(.dold:checked) .svart {
+  animation: svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite;
+  background: linear-gradient(-45deg, #ff0055, #00d4ff, #f5d539, #60a671);
+  background-size: 400% 400%;
+  animation-delay: 0.2s;
+}
+
+
+body:has(.dold:checked) .vit img,
+body:has(.dold:checked) .svart img {
+  animation: rgbSkifte 2s linear infinite, snurra 0.9s linear infinite;
+}
+
+
+@keyframes färg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes rgbSkifte {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+@keyframes flytanderam {
+  0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  100% { border-radius: 50% 50% 40% 60% / 40% 70% 50% 60%; }
+}
+
+@keyframes ljusblank {
+  from { -webkit-mask-position: 150%; }
+  to { -webkit-mask-position: -50%; }
+}
+
+@keyframes svava {
+  0% {
+    transform: perspective(600px) rotateX(4deg) rotateY(-6deg) translateY(0);
+    box-shadow: 10px 15px 25px rgba(0, 0, 0, 0.25);
+  }
+  100% {
+    transform: perspective(600px) rotateX(-4deg) rotateY(6deg) translateY(-15px);
+    box-shadow: -10px 30px 35px rgba(0, 0, 0, 0.15);
+  }
+}
+
+@keyframes blinka {
+  0%, 40%, 80% { background-color: #ff0055; }
+  20%, 60%, 100% { background-color: #007bff; }
+}
+
+@keyframes flyttahöger {
+  0% { transform: translateX(0) rotate(5deg); }
+  70% { transform: translateX(170px) rotate(-5deg); }
+  100% { transform: translateX(0) rotate(5deg); }
+}
+
+@keyframes flyttavänster {
+  0% { transform: translateX(0) rotate(-5deg); }
+  70% { transform: translateX(-170px) rotate(5deg); }
+  100% { transform: translateX(0) rotate(-5deg); }
+}
+
+@keyframes snurra {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }

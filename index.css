@@ -29,6 +29,15 @@ nav ul {
 }
 
 
+@keyframes blinka {
+  0% {
+    color: #ff0000; 
+  }
+  50% {
+    color: #0037ff; 
+  }
+}
+
 nav ul li:hover {
   background-color: rgb(238, 230, 230);
 
@@ -108,9 +117,6 @@ main {
   letter-spacing: 3px;
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, ;
   font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
-
-
-
 
 }
 
@@ -209,14 +215,12 @@ footer {
 
 }
 
-
-
 .burgerbakgrund {
   width: 50%;
   margin-top: 0;
   margin-right: 50px;
-  animation: jump 5s linear forwards infinite;
-  animation-delay: 2s;
+  animation: jump 18s linear forwards infinite;
+  animation-delay: 1s;
 
 }
 
@@ -230,10 +234,7 @@ footer {
 
   100% {
 
-   translate: -120px 18px;
+   translate: -1490px 154px;
   }
-
-
- 
 
 }

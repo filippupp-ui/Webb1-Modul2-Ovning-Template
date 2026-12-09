@@ -96,7 +96,7 @@ animation: burg 1.5s ease-out, forwards;
   font-weight: bold;
   font-size: 50px;
   padding: 30px;
-  animation: burg 1.5s ease-out, forwards;
+  animation: burg 1.2s ease-out, forwards;
   animation-timeline: view();
   animation-range: entry 0% cover 45%;
 
@@ -106,7 +106,7 @@ animation: burg 1.5s ease-out, forwards;
   width: 60vw;
   border: 2px white solid;
   border-radius: 15px;
-  animation: burg 1.5s ease-out, forwards;
+  animation: burg 1.2s ease-out, forwards;
   
 
 }
@@ -117,7 +117,7 @@ animation: burg 1.5s ease-out, forwards;
   width: 60vw;
   border: 2px white solid;
   border-radius: 15px;
-  animation: burg 1.5s ease-out, forwards;
+  animation: burg 1.2s ease-out, forwards;
    animation-timeline: view();
     animation-range: entry 0% cover 35%;
  

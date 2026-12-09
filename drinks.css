@@ -11,9 +11,6 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(-45deg, #e7a38f, #efa5c1, #92d4ec, #91c6ba);
-  background-size: 400% 400%;
-  animation: färg 3s ease infinite;
 }
 
 @keyframes färg {
@@ -43,16 +40,12 @@ nav a {
   width: 40vw;
   justify-self: right;
   border-radius: 45px;
-  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite;
-
 
 }
 
 .sista {
   width: 108px;
 }
-
-
 
 ul {
   display: flex;
@@ -64,6 +57,7 @@ ul {
   list-style: none;
   gap: 5vw;
   position: fixed;
+  z-index: 100;
 
 }
 
@@ -90,8 +84,7 @@ main {
   margin-left: auto;
   margin-right: auto;
   padding: 20px;
-  z-index: -2;
-
+  animation: burg 1s ease-out forwards;
 }
 
 .imgetta {
@@ -118,8 +111,7 @@ main {
   justify-self: right;
   border-radius: 45px;
 
-  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite;
-  box-shadow: 0 0 25px #ff0055;
+
 }
 
 @keyframes rgbSkifte {
@@ -174,6 +166,101 @@ main {
   }
 }
 
+.knapp {
+
+   padding: 10px;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+  z-index: 50;
+  cursor: pointer;
+  display: flex;
+  justify-self: right;
+  height: 40px;
+  width: 88px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+  margin-top: -5px;
+
+
+
+  animation: blinka 2s infinite alternate;
+}
+
+.nej:hover {
+  background-color: transparent !important;
+}
+
+
+
+.knapp:active {
+  background-color: #ff0055;
+  animation: färg 3s ease infinite;
+
+}
+
+.knapp::after {
+  content: "Tryck!!";
+}
+
+body:has(.dold:checked) .knapp::after {
+  content: "Stäng av!";
+  padding: -2px;
+}
+
+.dold {
+  display: none;
+}
+
+body:has(.dold:checked) {
+  animation: färg 2s ease infinite;
+  background: linear-gradient(-45deg, #e7a38f, #efa5c1, #92d4ec, #91c6ba);
+  background-size: 400% 400%;
+}
+
+.dold:checked~.hotdrinks .andrabilden {
+  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, flyttahöger 0.5s linear infinite;
+}
+
+body:has(.dold:checked) .colddrinksbild {
+  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, flyttahöger 0.5s linear infinite;
+}
+
+body:has(.dold:checked) .andra {
+  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body:has(.dold:checked) .första {
+  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body:has(.dold:checked) table {
+  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite,  flyttavänster 0.5s linear infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  animation-delay: 0.2s;
+}
+
+body:has(.dold:checked) .knapp {
+  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, färg 2s ease infinite, snurra 0.9s linear infinite ;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+
+}
 
 
 
@@ -184,28 +271,10 @@ table {
   height: 350px;
   align-items: center;
   border-radius: 37px;
+  color: black;
 
-  animation: flytanderam 2s ease-in-out infinite alternate;
 
-  
 }
-
-table tr {
-  opacity: 0;
-  animation: tabellrad 0.2s ease-out forwards infinite;
-}
-
-@keyframes tabellrad {
-  0% {
-    opacity: 0;
-    transform: translateX(-30px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
 
 th,
 td {
@@ -237,7 +306,7 @@ main img {
   justify-content: center;
   text-align: center;
   padding-bottom: 20px;
-  font-size: 76px;
+  font-size: 86px;
   margin-top: 105px;
   margin-bottom: 60px;
 
@@ -251,44 +320,16 @@ main img {
   font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
 
 
-  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, hjartslag 0.2s ease-in-out infinite;
-
 
 
 }
-
-@keyframes hjartslag {
-
-  0%,
-  100% {
-    transform: scale(1);
-  }
-
-  14% {
-    transform: scale(1.08);
-  }
-
-  28% {
-    transform: scale(1);
-  }
-
-  42% {
-    transform: scale(1.08);
-  }
-
-  70% {
-    transform: scale(1);
-  }
-}
-
-
 
 
 .första {
   justify-content: center;
   text-align: center;
   padding-bottom: 20px;
-  font-size: 76px;
+  font-size: 86px;
   margin-top: 60px;
   margin-bottom: 60px;
 
@@ -302,9 +343,10 @@ main img {
   font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
   border: none;
 
-  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, hjartslag 1s ease-in-out infinite,  svava 0.2s ease-in-out infinite alternate;
-}
+ 
 
+
+}
 
 
 
@@ -320,4 +362,116 @@ footer {
   height: 10vh;
   align-items: center;
   color: white;
+}
+
+
+@keyframes blinka {
+  0% {
+    background-color: #ff0055;
+
+  }
+
+  20% {
+    background-color: #007bff;
+  }
+
+  40% {
+    background-color: #ff0055;
+  }
+
+  60% {
+    background-color: #007bff;
+
+  }
+
+  80% {
+    background-color: #ff0055;
+  }
+
+  100% {
+    background-color: #007bff;
+  }
+}
+
+@keyframes burg {
+
+  0% {
+    opacity: 0;
+    transform: translateY(1750px);
+    transform: scale(0.01) rotate(5deg);
+    filter: blur(10px);
+
+  }
+
+  70% {
+    filter: blur(3px);
+
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+    filter: blur(0);
+
+
+  }
+
+}
+
+@keyframes flyttahöger {
+
+  0% {
+  
+    transform: translateX(0);
+    transform:  rotate(5deg);
+    
+
+  }
+
+  70% {
+    transform: translateX(170px) rotate(-5deg)
+  }
+
+  100% {
+
+    transform: translateX(0) rotate(5deg);
+   
+
+
+  }
+
+}
+
+@keyframes flyttavänster {
+
+  0% {
+  
+    transform: translateX(0);
+    transform:  rotate(-5deg);
+    
+
+  }
+
+  70% {
+    transform: translateX(-170px) rotate(5deg)
+  }
+
+  100% {
+
+    transform: translateX(0) rotate(-5deg);
+   
+
+
+  }
+
+}
+
+@keyframes snurra {
+  from {
+    transform: rotate(0deg) ;
+
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
