@@ -13,6 +13,13 @@ body {
   flex-direction: column;
 }
 
+
+.denna{
+  text-decoration: underline;
+  color:  rgb(242, 166, 52)
+}
+
+
 main {
   margin-top: 90px;
 }
@@ -86,7 +93,7 @@ img {
   margin-top: 20px;
   margin-bottom: 20px;
 
-  background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
+  background: linear-gradient(to right, rgb(242, 166, 52), rgb(203, 22, 22));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -105,7 +112,7 @@ img {
   margin-top: 48px;
   margin-bottom: 30px;
 
-  background: linear-gradient(to right, rgb(62, 255, 52), rgb(22, 90, 24));
+  background: linear-gradient(to right, rgb(41, 190, 33), rgb(24, 97, 26));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

@@ -14,6 +14,13 @@ body {
     flex-direction: column;
 }
 
+
+.denna{
+  text-decoration: underline;
+  color:  rgb(242, 166, 52)
+}
+
+
 nav a {
     text-decoration: none;
     color: rgb(35, 35, 95);

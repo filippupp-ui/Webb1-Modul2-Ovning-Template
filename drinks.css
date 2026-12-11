@@ -13,6 +13,13 @@ body {
   flex-direction: column;
 }
 
+
+.denna{
+  text-decoration: underline;
+  color:  rgb(242, 166, 52)
+}
+
+
 @keyframes färg {
   0% {
     background-position: 0% 50%;

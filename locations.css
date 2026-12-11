@@ -13,6 +13,13 @@ body {
   flex-direction: column;
 }
 
+
+.denna {
+  text-decoration: underline;
+  color: rgb(242, 166, 52)
+}
+
+
 nav a {
   text-decoration: none;
   color: rgb(35, 35, 95);
@@ -36,7 +43,7 @@ nav ul {
   list-style: none;
   gap: 5vw;
   position: fixed;
-z-index: 2;
+  z-index: 2;
 
 }
 
@@ -84,7 +91,7 @@ nav li {
   padding: 30px;
   margin-top: -50px;
   justify-self: center;
-animation: burg 1.5s ease-out, forwards;
+  animation: burg 1.5s ease-out, forwards;
 
 }
 
@@ -107,7 +114,7 @@ animation: burg 1.5s ease-out, forwards;
   border: 2px white solid;
   border-radius: 15px;
   animation: burg 1.2s ease-out, forwards;
-  
+
 
 }
 
@@ -118,9 +125,9 @@ animation: burg 1.5s ease-out, forwards;
   border: 2px white solid;
   border-radius: 15px;
   animation: burg 1.2s ease-out, forwards;
-   animation-timeline: view();
-    animation-range: entry 0% cover 35%;
- 
+  animation-timeline: view();
+  animation-range: entry 0% cover 35%;
+
 }
 
 main {
@@ -207,64 +214,64 @@ main::before {
 
 }
 
-.img2{
-    position: relative;
-    display: inline-block;
+.img2 {
+  position: relative;
+  display: inline-block;
 }
 
-.img2 img{
-    display: block;
-    border-radius: 15px;
+.img2 img {
+  display: block;
+  border-radius: 15px;
 }
 
-.img2::before{
-content: "";
-position: absolute;
-inset: 0;
-background-image: url(sweden.webp);
-background-size: cover;
-filter: blur(25px) saturate(1.5);
-z-index: -1;
-transform: scale(1.05);
+.img2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(sweden.webp);
+  background-size: cover;
+  filter: blur(25px) saturate(1.5);
+  z-index: -1;
+  transform: scale(1.05);
 
-opacity: 0;
-animation: fadeinglow 1s ease-out 1s forwards;
+  opacity: 0;
+  animation: fadeinglow 1s ease-out 1s forwards;
 }
 
-@keyframes fadeinglow{
-    to{
-        opacity: 1;
-    }
+@keyframes fadeinglow {
+  to {
+    opacity: 1;
+  }
 }
 
-.img3{
-    position: relative;
-    display: inline-block;
+.img3 {
+  position: relative;
+  display: inline-block;
 }
 
-.img3 img{
-    display: block;
-    border-radius: 15px;
+.img3 img {
+  display: block;
+  border-radius: 15px;
 }
 
-.img3::before{
-content: "";
-position: absolute;
-inset: 0;
-background-image: url(danmark.avif);
-background-size: cover;
-filter: blur(25px) saturate(1.5);
-z-index: -1;
-transform: scale(1.05);
-opacity: 0;
-animation: fadeinglow 1s ease-out 1s forwards;
+.img3::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(danmark.avif);
+  background-size: cover;
+  filter: blur(25px) saturate(1.5);
+  z-index: -1;
+  transform: scale(1.05);
+  opacity: 0;
+  animation: fadeinglow 1s ease-out 1s forwards;
 
 }
 
-@keyframes fadeinglow{
-    to{
-        opacity: 1;
-    }
+@keyframes fadeinglow {
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes burg {

@@ -28,6 +28,10 @@ nav ul {
 
 }
 
+.denna{
+  text-decoration: underline;
+  color:  rgb(242, 166, 52);
+}
 
 @keyframes blinka {
   0% {
@@ -304,8 +308,8 @@ footer {
 
 .nej:hover {
   background-color: transparent !important;
+  
 }
-
 
 .knapp::after {
   content: "Tryck!!";
@@ -346,7 +350,7 @@ body:has(.dold:checked) .theburgerjoint {
 
 
 body:has(.dold:checked) .burgerbakgrund {
-  animation: ljusblank 2s infinite, rgbSkifte 3s linear infinite, snurra 0.5s linear infinite;
+  animation: ljusblank 2s infinite, rgbSkifte 3s linear infinite, snurra 0.8s linear infinite;
 }
 
 
